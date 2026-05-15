@@ -171,8 +171,7 @@ The app reads from `assets/data.json`. Each restaurant entry follows this format
 ## Author
 
 **Olowookere**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your Name](https://linkedin.com/in/yourname)
+- GitHub: [@Joshua-dev-flutter]
 
 ---
 
