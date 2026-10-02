@@ -6,28 +6,7 @@ A modern food delivery app built with Flutter that allows users to browse restau
 
 ## Screenshots
 
-> To add screenshots, follow the steps below:
->
-> **Step 1 — Take a screenshot**
-> - Run the app on your emulator or device
-> - In Android Studio, click the **camera icon** in the emulator toolbar
-> - Or press `Ctrl + S` (Windows) / `Cmd + S` (Mac) inside the emulator
-> - Screenshots are saved to your Desktop by default
->
-> **Step 2 — Add a screenshots folder to your project**
-> ```
-> your_project/
-> ├── screenshots/
-> │   ├── home.png
-> │   ├── detail.png
-> │   ├── cart.png
-> │   └── profile.png
-> ├── lib/
-> └── pubspec.yaml
-> ```
->
-> **Step 3 — Reference them in this README**
-> Replace the placeholder table below with your actual screenshots
+
 
 | Home Screen | Detail Screen | Cart | Profile |
 |-------------|--------------|------|---------|
